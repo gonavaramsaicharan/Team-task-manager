@@ -1,0 +1,6 @@
+{
+  "name": "Nova Task Manager",
+  "description": "Ultra-modern 3D task manager with role-based features and MongoDB",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
